@@ -22,5 +22,18 @@ IDLE:
 ONE OF THE TALKING SPRITES:
 <img width="64" height="64" alt="sprite_1" src="https://github.com/user-attachments/assets/4f43894e-fe3e-4257-9d79-133095a46014" />
 
+# How to replicate it:
 
+1. install all the assets
+2. fab the pcb
+3. order the parts
+4. print the case
+5. solder the parts to the pcb
+6. make sure the screen fits well in the case either with glue or stabilizers
+7. download the firmware
+8. turn it on
+9. finish
+
+
+# The firmware was made by ai, but the hardware and art was made by me
 
